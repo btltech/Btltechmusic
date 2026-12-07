@@ -21,6 +21,22 @@ const YAHOO_MAN_SPOTIFY_URL = "https://open.spotify.com/track/3irTC2RLAxvGasLD37
 const YAHOO_MAN_YOUTUBE_URL = "https://youtu.be/l3EmqF0xKyI";
 const YAHOO_MAN_VIDEO_URL = "https://youtu.be/l3EmqF0xKyI";
 
+// BEGINNER EDITING: DO YOU FEEL THE SAME? (BTLTECH) single URLs
+const DO_YOU_FEEL_THE_SAME_SPOTIFY_URL = "https://open.spotify.com/track/0mSW9PlU7zTuF0YEU2voDP";
+const DO_YOU_FEEL_THE_SAME_APPLE_MUSIC_URL = "https://music.apple.com/gb/album/do-you-feel-the-same/6832598947?i=6832598948";
+const DO_YOU_FEEL_THE_SAME_YOUTUBE_URL = "https://youtu.be/yx5_EBiQXgI";
+
+// BEGINNER EDITING: PSA (MINISTRY OF ENJOYMENT) (Choko King) single URLs
+const PSA_SPOTIFY_URL = "https://open.spotify.com/track/6NEZe860JUcv0JzfkXNOhd";
+const PSA_APPLE_MUSIC_URL = "https://music.apple.com/gb/album/psa-ministry-of-enjoyment/6829286248?i=6829286249";
+const PSA_YOUTUBE_URL = "https://youtu.be/iRrwzy7BSOs";
+const PSA_TOPIC_YOUTUBE_URL = "https://youtu.be/ukRnChPOG0M";
+
+// BEGINNER EDITING: UP AGAIN (RHYME & BASS) single URLs
+const UP_AGAIN_SPOTIFY_URL = "https://open.spotify.com/track/5M9SadBStvffoyu5xde1Oe";
+const UP_AGAIN_APPLE_MUSIC_URL = "https://music.apple.com/gb/album/up-again/6838656318?i=6838656319";
+const UP_AGAIN_YOUTUBE_URL = "https://youtu.be/o1zIUfmml1c";
+
 // BEGINNER EDITING: YOU LIE / STACKING THE CASH / HOLD MY WAIST (BTLTECH) URLs
 const YOU_LIE_SPOTIFY_URL = "https://open.spotify.com/track/2Ziscn5WjSzprzNgc9dW7H";
 const YOU_LIE_APPLE_MUSIC_URL = "https://music.apple.com/gb/album/you-lied/1893236878?i=1893236958";
@@ -75,7 +91,7 @@ const CHOKO_SEASON_PRESAVE_URL = "https://distrokid.com/hyperfollow/chokoking/ch
 const CHOKO_SEASON_SPOTIFY_URL = "https://open.spotify.com/album/6L8ipGRG5ktSxEgHtt43SX";
 const CHOKO_SEASON_APPLE_MUSIC_URL = "https://music.apple.com/gb/album/choko-season-ep/6801895512";
 const CHOKO_SEASON_YOUTUBE_URL = "https://www.youtube.com/playlist?list=OLAK5uy_l8AFhhLfl8Ubg5DmdXy9AW9VtewN2Pd-I";
-const CHOKO_SEASON_VIDEO_URL = "https://youtu.be/toW3FsHkzOU";
+const CHOKO_SEASON_VIDEO_URL = "https://youtu.be/_9d18G7TDpQ";
 
 // BEGINNER EDITING: WHINE FOR ME (Choko King) platform and video link placeholders.
 // Paste official URLs below when available.
@@ -135,6 +151,9 @@ const rhymeAndBassLinks = {
   spotify: "https://open.spotify.com/artist/68aCO62Bztcy878fN6U1ZH",
   appleMusic: "https://music.apple.com/gb/artist/rhyme-and-bass/6804373684",
   boomplay: BOOMPLAY_RHYME_BASS_ARTIST_URL,
+  upAgainSpotify: UP_AGAIN_SPOTIFY_URL,
+  upAgainAppleMusic: UP_AGAIN_APPLE_MUSIC_URL,
+  upAgainYouTube: UP_AGAIN_YOUTUBE_URL,
   tickTockSpotify: TICK_TOCK_SPOTIFY_URL,
   tickTockAppleMusic: TICK_TOCK_APPLE_MUSIC_URL,
   tickTockYouTube: TICK_TOCK_YOUTUBE_URL,
@@ -165,7 +184,7 @@ const vaelmirahLinks = {
   holdMyWaistYouTube: "https://youtu.be/eY0DGXACKXs",
   badForMeSpotify: "https://open.spotify.com/track/5JbynWfjbk9PRmHBswP44A",
   badForMeAppleMusic: "https://music.apple.com/gb/album/bad-for-me-feat-choko-king/6829061918?i=6829061923",
-  badForMeYouTube: "https://youtu.be/kR-ntq17Mf4",
+  badForMeYouTube: "https://youtu.be/4QsqVUlZftg",
   bossModeSpotify: "https://open.spotify.com/track/2eZNDPmCBGJFx3J8kxKJi6",
   bossModeAppleMusic: "https://music.apple.com/gb/album/boss-mode/6829061918?i=6829061924",
   bossModeYouTube: "https://youtu.be/6qTeSW62ILk",
@@ -189,6 +208,21 @@ const vaelmirahLinks = {
 
 // BEGINNER EDITING: Choko King's own songs. Falls back to his hub links above when a song link is #.
 const chokoReleaseCatalog = {
+  psa: {
+    title: "PSA (Ministry of Enjoyment)",
+    artist: "Choko King",
+    type: "Single",
+    releaseDate: "2026-11-28",
+    clean: true,
+    genre: "Afro-Dancehall / Afrobeats",
+    description: "Choko King delivers PSA (Ministry of Enjoyment) — Afro-dancehall groove, bold delivery, and nonstop energy. Out now across all major platforms with the official lyric video.",
+    links: {
+      spotify: PSA_SPOTIFY_URL,
+      appleMusic: PSA_APPLE_MUSIC_URL,
+      youtube: PSA_YOUTUBE_URL,
+      video: PSA_YOUTUBE_URL
+    }
+  },
   chokoIsUno: {
     title: "Choko Is Uno",
     artist: "Choko King",
@@ -275,9 +309,9 @@ const chokoReleaseCatalog = {
   londonOutside: {
     links: {
       spotify: "https://open.spotify.com/track/1YUM6BY5ODMEirvxSytLkW?si=9760aabda4e146cc",
-      appleMusic: "https://music.apple.com/gb/album/london-outside-single/6788608520",
-      youtube: "https://youtu.be/toW3FsHkzOU",
-      video: "https://youtu.be/toW3FsHkzOU",
+      appleMusic: "https://music.apple.com/gb/album/london-outside/6788608520?i=6788608521",
+      youtube: "https://youtu.be/_9d18G7TDpQ",
+      video: "https://youtu.be/_9d18G7TDpQ",
       audiomack: "#"
     }
   },
@@ -359,6 +393,32 @@ const recoveraLinks = {
 // BEGINNER EDITING: Add release-specific links here so each song can go to its own page.
 // If a release link is #, that platform button stays hidden until its URL is added.
 const releaseCatalog = {
+  doYouFeelTheSame: {
+    title: "Do You Feel the Same?",
+    artist: "BTLTECH",
+    type: "Single",
+    releaseDate: "2026-12-02",
+    clean: true,
+    links: {
+      spotify: DO_YOU_FEEL_THE_SAME_SPOTIFY_URL,
+      appleMusic: DO_YOU_FEEL_THE_SAME_APPLE_MUSIC_URL,
+      youtube: DO_YOU_FEEL_THE_SAME_YOUTUBE_URL,
+      video: DO_YOU_FEEL_THE_SAME_YOUTUBE_URL
+    }
+  },
+  upAgain: {
+    title: "Up Again",
+    artist: "RHYME & BASS",
+    type: "Single",
+    releaseDate: "2026-11-30",
+    clean: true,
+    links: {
+      spotify: UP_AGAIN_SPOTIFY_URL,
+      appleMusic: UP_AGAIN_APPLE_MUSIC_URL,
+      youtube: UP_AGAIN_YOUTUBE_URL,
+      video: UP_AGAIN_YOUTUBE_URL
+    }
+  },
   holdMyWaist: {
     title: "Hold My Waist (with VAELMIRAH)",
     artist: "VAELMIRAH & BTLTECH",
@@ -619,18 +679,21 @@ const embedLinks = {
 const radioStations = {
   all: {
     id: "all",
-    name: "📻 All-Label Radio (29 Songs · 12-Hour Stream)",
+    name: "📻 All-Label Radio (33 Songs · 12-Hour Stream)",
     tagline: "Continuous 12-hour BTLTECH Music Radio stream plus individual song selector across BTLTECH, Choko King, VAELMIRAH, and RHYME & BASS.",
     channelUrl: "https://www.youtube.com/watch?v=f4ppGUla2j4",
     spotifyUrl: "https://open.spotify.com/playlist/5B6jlPnEuTe8rjQVYdfIrI",
     tracks: [
       { id: "f4ppGUla2j4", title: "BTLTECH MUSIC RADIO LIVE | Non-Stop Afrobeats, Dancehall & Afro-R&B (12 Hours)", artist: "BTLTECH Music Radio", watchUrl: "https://www.youtube.com/watch?v=f4ppGUla2j4" },
+      { id: "yx5_EBiQXgI", title: "Do You Feel the Same?", artist: "BTLTECH" },
+      { id: "iRrwzy7BSOs", title: "PSA (Ministry of Enjoyment)", artist: "Choko King" },
+      { id: "o1zIUfmml1c", title: "Up Again", artist: "RHYME & BASS" },
       { id: "OZsYZtvN2vY", title: "You Lie", artist: "BTLTECH" },
       { id: "OF_j5tNtuJg", title: "Choko Is Uno", artist: "Choko King" },
       { id: "eY0DGXACKXs", title: "Hold My Waist", artist: "VAELMIRAH x BTLTECH" },
       { id: "n2GxnyqoCzY", title: "TICK TOCK (Hickory Dickory Dock)", artist: "RHYME & BASS" },
       { id: "LGgCS8-5JJI", title: "God Made Di Man (Money Mad)", artist: "Choko King" },
-      { id: "kR-ntq17Mf4", title: "Bad for Me", artist: "VAELMIRAH ft. Choko King" },
+      { id: "4QsqVUlZftg", title: "Bad For Me", artist: "VAELMIRAH ft. Choko King" },
       { id: "ycGI08iciYE", title: "Weak Knees", artist: "BTLTECH" },
       { id: "ds_5blx7lkE", title: "Oh Big Man", artist: "Choko King" },
       { id: "yokj5NsiwyI", title: "Soft Life", artist: "VAELMIRAH" },
@@ -654,7 +717,7 @@ const radioStations = {
       { id: "DhsBhU3aavU", title: "Inevitable", artist: "Choko King" },
       { id: "0tu7avBvm3Y", title: "Go Slow", artist: "Choko King" },
       { id: "rXq5KBw2tDU", title: "Sweet Fire", artist: "Choko King" },
-      { id: "toW3FsHkzOU", title: "London Outside (Official Audio)", artist: "Choko King" }
+      { id: "_9d18G7TDpQ", title: "London Outside", artist: "Choko King" }
     ]
   },
   archive: {
@@ -674,6 +737,7 @@ const radioStations = {
     channelUrl: "https://www.youtube.com/@chokokingofficial",
     spotifyUrl: "https://open.spotify.com/playlist/1NIt863O7zDwTjhHf4pBdu",
     tracks: [
+      { id: "iRrwzy7BSOs", title: "PSA (Ministry of Enjoyment)", artist: "Choko King" },
       { id: "OF_j5tNtuJg", title: "Choko Is Uno", artist: "Choko King" },
       { id: "LGgCS8-5JJI", title: "God Made Di Man (Money Mad)", artist: "Choko King" },
       { id: "ds_5blx7lkE", title: "Oh Big Man", artist: "Choko King" },
@@ -684,8 +748,8 @@ const radioStations = {
       { id: "0tu7avBvm3Y", title: "Go Slow", artist: "Choko King" },
       { id: "DhsBhU3aavU", title: "Inevitable", artist: "Choko King" },
       { id: "rXq5KBw2tDU", title: "Sweet Fire", artist: "Choko King" },
-      { id: "toW3FsHkzOU", title: "London Outside (Official Audio)", artist: "Choko King" },
-      { id: "kR-ntq17Mf4", title: "Bad for Me (VAELMIRAH ft. Choko King)", artist: "VAELMIRAH ft. Choko King" }
+      { id: "_9d18G7TDpQ", title: "London Outside", artist: "Choko King" },
+      { id: "4QsqVUlZftg", title: "Bad For Me (VAELMIRAH ft. Choko King)", artist: "VAELMIRAH ft. Choko King" }
     ]
   },
   vaelmirah: {
@@ -696,7 +760,7 @@ const radioStations = {
     spotifyUrl: "https://open.spotify.com/album/05G7jiPy5S14aaYHYH2yGX",
     tracks: [
       { id: "eY0DGXACKXs", title: "Hold My Waist (x BTLTECH)", artist: "VAELMIRAH x BTLTECH" },
-      { id: "kR-ntq17Mf4", title: "Bad for Me (ft. Choko King)", artist: "VAELMIRAH ft. Choko King" },
+      { id: "4QsqVUlZftg", title: "Bad For Me (ft. Choko King)", artist: "VAELMIRAH ft. Choko King" },
       { id: "syqDiNRboDw", title: "Jo (The Whisper Dance)", artist: "VAELMIRAH" },
       { id: "6qTeSW62ILk", title: "Boss Mode", artist: "VAELMIRAH" },
       { id: "yokj5NsiwyI", title: "Soft Life (Visual Lyric Video)", artist: "VAELMIRAH" },
@@ -713,6 +777,7 @@ const radioStations = {
     channelUrl: "https://www.youtube.com/@rhymebass",
     spotifyUrl: "https://open.spotify.com/artist/68aCO62Bztcy878fN6U1ZH",
     tracks: [
+      { id: "o1zIUfmml1c", title: "Up Again", artist: "RHYME & BASS" },
       { id: "n2GxnyqoCzY", title: "TICK TOCK (Hickory Dickory Dock)", artist: "RHYME & BASS" },
       { id: "0YW7seIZRh0", title: "Archive! Archive!", artist: "RHYME & BASS" },
       { id: "-KLmYo779JQ", title: "Money Don't Make the Man", artist: "RHYME & BASS" },
@@ -726,6 +791,7 @@ const radioStations = {
     channelUrl: "https://www.youtube.com/@btltechmusic",
     spotifyUrl: "https://open.spotify.com/artist/3t2rkD90BbAtlzi5Tn4jPu",
     tracks: [
+      { id: "yx5_EBiQXgI", title: "Do You Feel the Same?", artist: "BTLTECH" },
       { id: "OZsYZtvN2vY", title: "You Lie", artist: "BTLTECH" },
       { id: "eY0DGXACKXs", title: "Hold My Waist (with VAELMIRAH)", artist: "VAELMIRAH x BTLTECH" },
       { id: "H6dtqlzQxkg", title: "Welcome to Lagos (New Visual)", artist: "BTLTECH" },
